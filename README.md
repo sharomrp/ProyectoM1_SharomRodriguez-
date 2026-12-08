@@ -55,14 +55,12 @@ Después de tener la estructura HTML empezada continué con CSS y la IA empezó 
 Le enseñé a la IA la consigna para que tuviera más claro lo que necesitaba y quería alcanzar. 
 
 ### Primera revisión
+![Primera revisión](capturas/primera%20revisión.4.jpg)
 
-![Primera revisión](capturas/primera revisión.4.jpg)
-
-Le mostré a la IA el avance que tenía para que me ayudara por si debía corregir algo, cambié lo que me sugirió, lo revisé y me gustó el resultado.
+ Le mostré a la IA el avance que tenía para que me ayudara por si debía corregir algo, cambié lo que me sugirió, lo revisé y me gustó el resultado.
 
 ### Paso 7A
-
-![Paso 7A](capturas/paso 7A.5.jpg)
+![Paso 7A](capturas/paso%207A.5.jpg)
 
 A veces no entendía algunos pasos que me daba luego lo revisabamos, volvía a explicarme cada paso y lo corregíamos juntos.
 

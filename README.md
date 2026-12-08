@@ -3,7 +3,7 @@
 Aplicación web interactiva desarrollada con **HTML, CSS y JavaScript vanilla** para generar paletas de colores aleatorias, alternar formatos (`HEX` y `HSL`), elegir el tamaño de la paleta (`6`, `8` o `9` colores), bloquear colores individuales, copiar códigos al portapapeles con notificación visual y guardar paletas favoritas en `localStorage`, adaptando el fondo de la interfaz según el mes del año.
 
 ## Demo en vivo
-- **GitHub Pages:** `https://sharomrp.github.io/ProyectoM1_SharomRodriguez-/` *(reemplaza con tu URL real una vez activado Pages)*
+- **GitHub Pages:** `https://sharomrp.github.io/ProyectoM1_SharomRodriguez-/` 
 
 ## Funcionalidades principales
 - **Generación dinámica de paletas:** Crea tarjetas de color en tiempo real según la cantidad seleccionada (`6`, `8` o `9` colores).
@@ -36,3 +36,55 @@ Aplicación web interactiva desarrollada con **HTML, CSS y JavaScript vanilla** 
 ## Capturas y documentación del uso de IA
 - **Capturas / flujo de la app:** *(Agrega aquí tus capturas de pantalla o GIF del generador, bloqueo de colores, favoritos y temas estacionales)*.
 - **Uso de IA:** *(Documenta aquí los prompts clave utilizados durante el desarrollo y el resultado obtenido junto con sus capturas correspondientes)*.
+
+## Capturas y proceso con IA
+
+### Primer prompt
+![Primer prompt](capturas/primer prompt.1.jpg)
+
+El primer paso fue hacer el primer prompt para pedirle a la IA que me ayudara con este proyecto como si no tuviera ningún conocimiento y me explicara de formamuy detallada.
+
+### CSS
+![CSS](capturas/CSS.2.jpg)
+
+Después de tener la estructura HTML empezada continué con CSS y la IA empezó explicandome qué es y para qué.
+
+### Consigna
+![Condigna](capturas/consigna.3.jpg)
+
+Le enseñé a la IA la consigna para que tuviera más claro lo que necesitaba y quería alcanzar. 
+
+### Primera revisión
+![Primera revisión](capturas/primera revisión.4.jpg)
+
+Le mostré a la IA el avance que tenía para que me ayudara por si debía corregir algo, cambié lo que me sugirió, lo revisé y me gustó el resultado.
+
+### Paso 7A
+![Paso 7A](capturas/paso 7A.5.jpg)
+
+A veces no entendía algunos pasos que me daba luego lo revisabamos, volvía a explicarme cada paso y lo corregíamos juntos.
+
+### Título
+![título](capturas/título.6.jpg)
+
+Me di cuenta que al hacer un cambio se borró el titulo, tuvimos que revisarlo nuevamente y corregirlo para dejarlo como yo quería en un principio.
+
+### Paletas favoritas
+![Paletas favoritas](capturas/paletas favoritas.7.jpg)
+
+Le pedí que me hiciera el botón de paletas favoritas, me dió el código, lo revisé, lo pegué y luego confirmé en el navegador que funcionara correctamente.
+
+### Segunda revisión
+![Segunda revisión](capturas/segunda revisión.8.jpg)
+
+Hicimos un resumen del avance que se tenía hasa este punto, se probó en el navegador si todos los botones funcionaban correctamente o si había que hacer alguna corrección.
+
+### Temporada año
+![Temporada año](capturas/temporada año.jpg)
+![temporadas](capturas/temporadas.10.jpg)
+
+Quise que el fondo de la página fuera temático, por ejemplo, según la temporada y la estación del año.
+
+### final
+
+Por último se confirmó que todo funcionara de forma correcta y se dió por finalizado.

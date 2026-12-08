@@ -42,7 +42,7 @@ Aplicación web interactiva desarrollada con **HTML, CSS y JavaScript vanilla** 
 ### Primer prompt
 ![Primer prompt](capturas/primer prompt.1.jpg)
 
-El primer paso fue hacer el primer prompt para pedirle a la IA que me ayudara con este proyecto como si no tuviera ningún conocimiento y me explicara de formamuy detallada.
+El primer paso fue hacer el primer prompt para pedirle a la IA que me ayudara con este proyecto como si no tuviera ningún conocimiento y me explicara de forma muy detallada.
 
 ### CSS
 ![CSS](capturas/CSS.2.jpg)
@@ -50,16 +50,18 @@ El primer paso fue hacer el primer prompt para pedirle a la IA que me ayudara co
 Después de tener la estructura HTML empezada continué con CSS y la IA empezó explicandome qué es y para qué.
 
 ### Consigna
-![Condigna](capturas/consigna.3.jpg)
+![Consigna](capturas/consigna.3.jpg)
 
 Le enseñé a la IA la consigna para que tuviera más claro lo que necesitaba y quería alcanzar. 
 
 ### Primera revisión
+
 ![Primera revisión](capturas/primera revisión.4.jpg)
 
 Le mostré a la IA el avance que tenía para que me ayudara por si debía corregir algo, cambié lo que me sugirió, lo revisé y me gustó el resultado.
 
 ### Paso 7A
+
 ![Paso 7A](capturas/paso 7A.5.jpg)
 
 A veces no entendía algunos pasos que me daba luego lo revisabamos, volvía a explicarme cada paso y lo corregíamos juntos.

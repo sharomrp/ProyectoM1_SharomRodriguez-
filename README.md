@@ -70,17 +70,17 @@ A veces no entendía algunos pasos que me daba luego lo revisabamos, volvía a e
 Me di cuenta que al hacer un cambio se borró el titulo, tuvimos que revisarlo nuevamente y corregirlo para dejarlo como yo quería en un principio.
 
 ### Paletas favoritas
-![Paletas favoritas](capturas/paletas favoritas.7.jpg)
+![Paletas favoritas](capturas/paletas%20favoritas.7.jpg)
 
 Le pedí que me hiciera el botón de paletas favoritas, me dió el código, lo revisé, lo pegué y luego confirmé en el navegador que funcionara correctamente.
 
 ### Segunda revisión
-![Segunda revisión](capturas/segunda revisión.8.jpg)
+![Segunda revisión](capturas/segunda%20revisión.8.jpg)
 
 Hicimos un resumen del avance que se tenía hasa este punto, se probó en el navegador si todos los botones funcionaban correctamente o si había que hacer alguna corrección.
 
 ### Temporada año
-![Temporada año](capturas/temporada año.jpg)
+![Temporadaaño](capturas/temporada año.jpg)
 ![temporadas](capturas/temporadas.10.jpg)
 
 Quise que el fondo de la página fuera temático, por ejemplo, según la temporada y la estación del año.

@@ -40,7 +40,7 @@ Aplicación web interactiva desarrollada con **HTML, CSS y JavaScript vanilla** 
 ## Capturas y proceso con IA
 
 ### Primer prompt
-![Primer prompt](capturas/primer prompt.1.jpg)
+![Primer prompt](capturas/primer%20prompt.1.jpg)
 
 El primer paso fue hacer el primer prompt para pedirle a la IA que me ayudara con este proyecto como si no tuviera ningún conocimiento y me explicara de forma muy detallada.
 
@@ -80,7 +80,7 @@ Le pedí que me hiciera el botón de paletas favoritas, me dió el código, lo r
 Hicimos un resumen del avance que se tenía hasa este punto, se probó en el navegador si todos los botones funcionaban correctamente o si había que hacer alguna corrección.
 
 ### Temporada año
-![Temporadaaño](capturas/temporada año.jpg)
+![Temporada año](capturas/temporada%20año.jpg)
 ![temporadas](capturas/temporadas.10.jpg)
 
 Quise que el fondo de la página fuera temático, por ejemplo, según la temporada y la estación del año.
